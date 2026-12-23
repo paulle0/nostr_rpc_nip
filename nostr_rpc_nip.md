@@ -19,7 +19,7 @@ Example request:
 
 ```js
 {
-    "kind" 23194,
+    "kind" 4194,
     "tags": [
         ["encryption", "nip44_v2"],
         ["p", "03..." ] // public key of the requestee
@@ -38,7 +38,7 @@ Example response:
 
 ```js
 {
-    "kind" 23195,
+    "kind" 4195,
     "tags": [
         ["p", "03..." ] // public key of the requestor
         ["e", "1234"] // id of the request event this is responding to

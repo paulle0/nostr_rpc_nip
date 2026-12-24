@@ -7,8 +7,8 @@ This NIP defines a way to communicate over nostr relays in a rpc style format.
 
 There are two core event kinds:
 
-- `Request event`: 4194
-- `Response event`: 4195
+- `Request event`: 14194
+- `Response event`: 14195
 
 ### Request and response event
 
@@ -19,7 +19,7 @@ Example request:
 
 ```js
 {
-    "kind" 4194,
+    "kind" 14194,
     "tags": [
         ["encryption", "nip44_v2"],
         ["p", "03..." ] // public key of the requestee
@@ -38,10 +38,10 @@ Example response:
 
 ```js
 {
-    "kind" 4195,
+    "kind" 14195,
     "tags": [
         ["p", "03..." ] // public key of the requestor
-        ["e", "1234"] // id of the request event this is responding to
+        ["e", "1234..."] // id of the request event this is responding to
         // ...
     ],
     "content": nip44_encrypt({ // Encrypted using the scheme requested by the requestor.
